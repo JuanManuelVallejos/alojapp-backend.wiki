@@ -1,4 +1,4 @@
-== Logging
+# Logging
 
 Para mantener un control de lo que esta pasando por la aplicación decidimos optar por la herramienta de log4j tradicional. Para descargarla necesitamos adicionar la dependencia:
 
