@@ -11,9 +11,8 @@ El cual nos pide implemntar una clase implemente la interfaz UserDetailsService 
 
 		public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException
 
-Lo implementamos a raiz de la tabla _user_app _(no la llamamos simplemnte User por motivos de palabras reservadas).
-Este metodo nos hace devolver un objeto que posee user, pass (encriptada) y roles que posee. Los roles se encuentran en la tabla 
-_role_app _y se relaciona con el usuario a traves de la tabla _users_roles_.
+Lo implementamos a raiz de la tabla _user_app_ (no la llamamos simplemente User por motivos de palabras reservadas).
+Este metodo nos hace devolver un objeto que posee user, pass (encriptada) y roles que posee. Los roles se encuentran en la tabla _role_app_ y se relaciona con el usuario a traves de la tabla _users_roles_ .
 
 Spring security tambien nos da la posibilidad de manejar permisos de acuerdo a sus roles.
 A traves de anottations que nos provee springframework podemos inyectar una clase de configuración, en nuestro caso 
