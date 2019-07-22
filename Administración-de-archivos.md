@@ -1,6 +1,6 @@
 # Administracion de archivos
 
-Para la subida y descarga de archivos se implemento en principio las herramientas proporcionadas por **Springboot**
+Para la subida y descarga de archivos se implemento en principio las herramientas proporcionadas por **Springboot** .
 
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -14,7 +14,7 @@ El cual lo llegamos a finalizar al punto de funcionar de manera local a traves d
 
 Cuando tuvimos que hacer esto mismo pero en el server no pudimos guardar los files en un administrador de archivos por lo que eliminamos esta clase y optamos por [FileStack](https://www.filestack.com/) el cual si bien era pago, nos proveia una manera rápida (velocidad es lo que estabamos necesitando) y una version gratuita para salir del paso siempre y cuando la aplicación sea chica.
 
-Para implementar esta herramienta creamos un Service llamado **CloudFileService ** el cual consta del método:
+Para implementar esta herramienta creamos un Service llamado **CloudFileService** el cual consta del método:
 
         public CloudFile uploadCloudFile(MultipartFile mpFile)
 
